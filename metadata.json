@@ -1,0 +1,6 @@
+{
+  "name": "Nigeria Esports Federation",
+  "description": "The official national portal for Nigerian esports, including player directories, club registries, and national rankings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
